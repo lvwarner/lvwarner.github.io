@@ -1,0 +1,2581 @@
+:: StoryTitle
+Twine Project
+
+
+:: StoryData
+{
+  "ifid": "6B095002-623A-46E1-8CF9-7C1130A7A941",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "start",
+  "tag-colors": {
+    "dinner": "purple",
+    "language": "purple",
+    "failure": "purple",
+    "gettingBetter": "yellow",
+    "career": "green",
+    "hobby": "green",
+    "show": "green",
+    "aesthetic": "blue",
+    "trait": "blue",
+    "psych": "blue"
+  },
+  "zoom": 1
+}
+
+
+:: Actually text someone back? {"position":"2575,675","size":"100,100"}
+(live: 0.5s)[(t8n:"dissolve")[That wasn't so hard.](stop:)]
+
+(live: 2s)[(t8n:"dissolve")[Oh!](stop:)](live: 3s)[(t8n:"dissolve")[ They responded!](stop:)]
+
+(live: 5s)[(t8n:"dissolve")[//Them: Haha no worries! It's been hectic for me too. Wanna grab coffee and catch up?//](stop:)]
+
+
+{(live: 8s)[(t8n:"dissolve")[
+<u> Make plans? </u>
+
+(mouseover-replace: "Make plans?")[But I'm so busy]](stop:)]}
+(live: 10s)[(t8n:"dissolve")[So busy.](stop:)]
+(live: 10.25s)[(t8n:"dissolve")[So busy.](stop:)]
+(live: 10.4s)[(t8n:"dissolve")[So busy.](stop:)]
+(live: 10.5s)[(t8n:"dissolve")[So busy.](stop:)]
+
+(live: 12s)[(t8n:"dissolve")[(link: "Return to Quiz")[
+  (go-to: "dinnerResults")
+]](stop:)]
+(live: 12s)[(t8n:"dissolve")[(link: "Return to Home Page")[
+  (go-to: "start")
+]](stop:)]
+
+
+(live: 17s)[(t8n:"dissolve")[(link: "Or...make plans anyway?")[
+ (go-to: "Make plans?")
+]](stop:)]
+
+
+
+:: Afternoon [gettingBetter] {"position":"375,350","size":"100,100"}
+{(set: $book to 1)
+(set: $good to it + 1)
+(set: $ending to it + 1)
+(live: 1s)[(t8n:"dissolve")[The world building reminds me of a book I used to love when I was a kid. ](stop:)]}
+
+(live: 4s)[(t8n:"dissolve")[I think I like stories like this,](stop:)] (live: 5s)[(t8n:"dissolve")[even if I still can’t stand the main character.](stop:)]
+
+(live: 7s)[(t8n:"dissolve")[If I was writing the book, there’s a lot I would do differently.](stop:)]
+
+(live: 10s)[(t8n:"dissolve")[But that just makes me want to keep reading.](stop:)]
+
+(live: 13s)[(t8n:"dissolve")[What else do I like? What else don’t I like?](stop:)]
+
+(live: 17s)[(t8n:"dissolve")[I forgot how fun it can be to surprise myself. ](stop:)]
+
+(live: 21s)[(t8n:"dissolve")[Maybe I don’t need all the answers right away.](stop:)]
+
+
+
+{(live: 24s)[(t8n:"dissolve")[(link: "Return to Quiz")[
+  (set: $ending to it -1)(go-to: "showResults")
+]](stop:)]}
+{(live: 24s)[(t8n:"dissolve")[(link: "Return to Home Page")[
+  (go-to: "start")
+]](stop:)]}
+
+
+
+
+:: Bad Ending {"position":"1450,75","size":"100,100"}
+(live: 2s)[(t8n:"dissolve")[My name is XXXXX XXXXXXX, and I don’t know who I am. ](stop:)]
+
+(live: 4s)[(t8n:"dissolve")[Life is passing me by. ](stop:)]
+(live: 4.2s)[(t8n:"dissolve")[Life is passing me by. ](stop:)]
+(live: 4.35s)[(t8n:"dissolve")[Life is passing me by. ](stop:)]
+(live: 4.45s)[(t8n:"dissolve")[Life is passing me by. ](stop:)]
+(live: 4.5s)[(t8n:"dissolve")[Life is passing me by. ](stop:)]
+(live: 4.53s)[(t8n:"dissolve")[Life is passing me by. ](stop:)]
+(live: 4.55s)[(t8n:"dissolve")[Life is passing me by. ](stop:)]
+(live: 4.56s)[(t8n:"dissolve")[Life is passing me by. ](stop:)]
+
+(live: 7s)[(t8n:"dissolve")[If I don’t figure this out soon... ](stop:)]
+
+(live: 10s)[(t8n:"dissolve")[I might just disappear.](stop:)]
+
+(live: 31s)[(t8n:"dissolve")[(link: "Return to Home Page")[
+  (go-to: "start")
+]](stop:)]
+
+
+
+:: Break {"position":"1525,1025","size":"100,100"}
+(live: 1s)[(t8n:"dissolve")[It’s hot outside.](stop:)]
+(live: 3s)[(t8n:"dissolve")[ Everything is too still.](stop:)]
+(live: 5s)[(t8n:"dissolve")[Well, except for the clouds.](stop:)]
+(live: 7s)[(t8n:"dissolve")[They’re sailing across the sky, almost like big parade floats. ](stop:)] 
+(live: 10s)[(t8n:"dissolve")[That’s sort of nice.](stop:)]
+
+
+
+
+
+
+
+
+
+
+(live: 12s)[(t8n:"dissolve")[(link: "Go back inside and return to the Quiz?")[
+  (go-to: "aesResults")
+]](stop:)]
+(live: 12s)[(t8n:"dissolve")[(link: "Go back inside and return to the Home Page?")[
+  (go-to: "start")
+]](stop:)]
+
+
+
+
+(live: 14s)[(t8n:"dissolve")[(link: "Maybe I’ll just wait a little bit longer.")[
+  (go-to: "Maybe")
+]](stop:)]
+
+
+
+:: Call a friend? {"position":"2575,550","size":"100,100"}
+(live: 1s)[(t8n:"dissolve")[No one picks up.](stop:)]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(live: 3s)[(t8n:"dissolve")[(link: "Return to Quiz")[
+  (go-to: "dinnerResults")
+]](stop:)]
+(live: 3s)[(t8n:"dissolve")[(link: "Return to Home Page")[
+  (go-to: "start")
+]](stop:)]
+
+
+
+
+
+
+(live: 7s)[(t8n:"dissolve")[(link: "Catch up on text messages?")[
+  (go-to: "Catch up on text messages?")
+]](stop:)]
+
+
+
+:: Catch up on text messages? {"position":"2575,625","size":"100,100"}
+(live: 1s)[(t8n:"dissolve")[So many unopened texts.](stop:)]
+(live: 2.5s)[(t8n:"dissolve")[So many unopened texts.](stop:)]
+(live: 2.75s)[(t8n:"dissolve")[So many unopened texts.](stop:)]
+(live: 2.85s)[(t8n:"dissolve")[So many unopened texts.](stop:)]
+(live: 2.9s)[(t8n:"dissolve")[So many unopened texts.](stop:)]
+(live: 2.92s)[(t8n:"dissolve")[So many unopened texts.](stop:)]
+(live: 2.94s)[(t8n:"dissolve")[So many unopened texts.](stop:)]
+(live: 2.95s)[(t8n:"dissolve")[So many unopened texts.](stop:)]
+
+
+
+
+
+
+
+(live: 5s)[(t8n:"dissolve")[(link: "Return to Quiz")[
+  (go-to: "dinnerResults")
+]](stop:)]
+(live: 5s)[(t8n:"dissolve")[(link: "Return to Home Page")[
+  (go-to: "start")
+]](stop:)]
+
+
+
+(live: 8.5s)[(t8n:"dissolve")[(link: "No. I should actually text someone back.")[
+  (go-to: "Actually text someone back?")
+]](stop:)]
+
+
+:: Ending {"position":"2050,50","size":"100,100"}
+(if: $good is >= 3)[
+{(enchant: ?page, (background: "images/butterfly.jpg"))
+}(live: 2s)[(t8n:"dissolve")[My name is XXXXX XXXXXXXX. I have family and friends who care about me, even when I’m disorganized, or self-centered, or boring, or uncertain. Those relationships aren’t perfect, and sometimes I wish they were more like what I see online or in the movies, but most of the time, I’m grateful to have made real connections. Even when I’m lonely, love exists in my life.](stop:)]
+
+(live: 12s)[(t8n:"dissolve")[Sometimes I feel sad, or anxious, or insecure, or out of control, but I still find moments of joy, too. I feel connected to the world around me. There are parts of myself that I feel proud of, even if I’m still not totally sure what makes me who I am. While that uncertainty often feels daunting, sometimes it feels a bit like freedom.](stop:)]
+
+(live: 22s)[(t8n:"dissolve")[I could be anyone. I can be whoever I want. Not knowing means I get to keep exploring. I get to try new things, like reading new books, watching new shows, trying new hobbies, pursuing different careers, and if I end up hating them, then I wonder if that’s part of the experience of becoming, too. ](stop:)]
+
+(live: 32s)[(t8n:"dissolve")[In my free time, sometimes I still click around on those old personality quiz websites, but these days they seem so silly, just something to pass the time. They feel so much less real than they used to. And me?  ](stop:)]
+
+(live: 42s)[(t8n:"dissolve")[I feel the realest I ever have.]](stop:)
+
+
+
+(live: 45s)[(t8n:"dissolve")[(link: "Play Again")[
+ (set: $ending to 0)(set: $good to 0)(go-to: "start")
+]](stop:)]]{
+
+
+}(else-if: $good < 3)[(live: 2s)[(t8n:"dissolve")[My name is XXXXX XXXXXXX, and I don’t know who I am. ](stop:)]
+
+(live: 4s)[(t8n:"dissolve")[Life is passing me by. ](stop:)]
+(live: 4.2s)[(t8n:"dissolve")[Life is passing me by. ](stop:)]
+(live: 4.35s)[(t8n:"dissolve")[Life is passing me by. ](stop:)]
+(live: 4.45s)[(t8n:"dissolve")[Life is passing me by. ](stop:)]
+(live: 4.5s)[(t8n:"dissolve")[Life is passing me by. ](stop:)]
+(live: 4.53s)[(t8n:"dissolve")[Life is passing me by. ](stop:)]
+(live: 4.55s)[(t8n:"dissolve")[Life is passing me by. ](stop:)]
+(live: 4.56s)[(t8n:"dissolve")[Life is passing me by. ](stop:)]
+
+(live: 7s)[(t8n:"dissolve")[If I don’t figure this out soon... ](stop:)]
+
+(live: 10s)[(t8n:"dissolve")[I might just disappear.](stop:)]
+
+(live: 13s)[(t8n:"dissolve")[(link: "Return to Home Page")[
+  (set: $ending to 0)(set: $good to 0)(go-to: "start")
+]](stop:)]
+]
+
+
+
+:: Exit {"position":"1800,325","size":"100,100"}
+(live: 2s)[(t8n:"dissolve")[Now what?](stop:)]
+(live: 4s)[(t8n:"dissolve")[Now what?](stop:)]
+(live: 5s)[(t8n:"dissolve")[Now what?](stop:)]
+(live: 5.5s)[(t8n:"dissolve")[Now what?](stop:)]
+(live: 6s)[(t8n:"dissolve")[Now what?](stop:)]
+(live: 6.5s)[(t8n:"dissolve")[Now what?](stop:)]
+(live: 6.75s)[(t8n:"dissolve")[Now what?](stop:)]
+(live: 7s)[(t8n:"dissolve")[Now what?](stop:)]
+(live: 7.15s)[(t8n:"dissolve")[Now what?](stop:)]
+(live: 7.3s)[(t8n:"dissolve")[Now what?](stop:)]
+(live: 7.35s)[(t8n:"dissolve")[Now what?](stop:)]
+(live: 7.4s)[(t8n:"dissolve")[Now what?](stop:)]
+
+{(live: 9.5s)[(t8n:"dissolve")[(link: "Return to PersonHood")[
+  (go-to: "start")
+]](stop:)]}
+
+
+
+
+
+:: Go for a walk {"position":"1525,975","size":"100,100"}
+(live: 1s)[(t8n:"dissolve")[I’m a mess.](stop:)]
+(live: 3s)[(t8n:"dissolve")[I haven’t showered.](stop:)]
+(live: 5s)[(t8n:"dissolve")[Do I really want to be seen like this?](stop:)]
+
+
+
+
+
+
+
+
+
+
+
+
+
+(live: 7s)[(t8n:"dissolve")[(link: "Return to Quiz")[
+  (go-to: "aesResults")
+]](stop:)]
+(live: 7s)[(t8n:"dissolve")[(link: "Return to Home Page")[
+  (go-to: "start")
+]](stop:)]
+
+
+
+
+(live: 10s)[(t8n:"dissolve")[(link: "At least sit on the porch and get some fresh air?")[
+  (go-to: "Porch")
+]](stop:)]
+
+
+
+:: Keep {"position":"375,325","size":"100,100"}
+(live: 1s)[(t8n:"dissolve")[I don’t like the main character very much. ](stop:)]
+
+(live: 3s)[(t8n:"dissolve")[But the author’s style of writing is interesting.](stop:)]
+
+
+
+
+
+
+
+
+
+
+
+(live: 7s)[(t8n:"dissolve")[(link: "Return to Quiz")[
+  (go-to: "showResults")
+]](stop:)]
+(live: 7s)[(t8n:"dissolve")[(link: "Return to Home Page")[
+  (go-to: "start")
+]](stop:)]
+
+
+
+
+(live: 10s)[(t8n:"dissolve")[(link: "Spend the afternoon reading the book?")[
+  (go-to: "Afternoon")
+]](stop:)]
+
+
+
+:: Library {"position":"375,275","size":"100,100"}
+(live: 1s)[(t8n:"dissolve")[But what if I don’t like it as much as I thought I would? ](stop:)]
+
+(live: 3s)[(t8n:"dissolve")[That feels like a big waste of time.](stop:)]
+
+
+
+
+
+
+
+
+
+
+
+(live: 7s)[(t8n:"dissolve")[(link: "Return to Quiz")[
+  (go-to: "showResults")
+]](stop:)]
+(live: 7s)[(t8n:"dissolve")[(link: "Return to Home Page")[
+  (go-to: "start")
+]](stop:)]
+
+
+
+
+(live: 10s)[(t8n:"dissolve")[(link: "Give it a try anyway?")[
+  (go-to: "Try")
+]](stop:)]
+
+
+
+:: Make plans? [gettingBetter] {"position":"2575,725","size":"100,100"}
+{(set: $friend to 1)
+(set: $good to it + 1)
+(set: $ending to it + 1)
+(live: 0.5s)[(t8n:"dissolve")[I meet my friend at the coffee shop.](stop:)]}
+
+(live: 2.5s)[(t8n:"dissolve")[It may not be a whirlwind romance, but...](stop:)]
+(live: 4.5s)[(t8n:"dissolve")[I feel a bit less lonely anyway. ](stop:)]
+
+
+(live: 7.5s)[(t8n:"dissolve")[I feel...](stop:)]
+(live: 9.5s)[(t8n:"dissolve")[A bit more like myself.](stop:)]
+
+
+
+
+(live: 12s)[(t8n:"dissolve")[(link: "Return to Quiz")[
+ (set: $ending to it -1) (go-to: "dinnerResults")
+]](stop:)]
+(live: 12s)[(t8n:"dissolve")[(link: "Return to Home Page")[
+  (go-to: "start")
+]](stop:)]
+
+
+
+:: Maybe [gettingBetter] {"position":"1525,1050","size":"100,100"}
+{(set: $walk to 1)
+(set: $good to it + 1)
+(set: $ending to it + 1)
+
+}(live: 1s)[(t8n:"dissolve")[I start to notice all the little moving pieces of the world around me, the things I never really stop and pay attention to.](stop:)]
+
+(live: 5s)[(t8n:"dissolve")[When a strong wind blows, it makes it look like the trees are bursting into applause. ](stop:)]
+
+(live: 9s)[(t8n:"dissolve")[Two squirrels dance around each other, and then leap into the bushes.](stop:)]
+
+(live: 13s)[(t8n:"dissolve")[In the distance, an old sedan putters down the street. ](stop:)]
+
+(live: 17s)[(t8n:"dissolve")[Sometimes it feels like I always have to be asserting who I am, putting myself out there.](stop:)]
+
+(live: 21s)[(t8n:"dissolve")[But now, sitting here and just taking everything in, ](stop:)] (live: 23s)[(t8n:"dissolve")[there’s no need to prove anything.](stop:)] 
+
+(live: 29s)[(t8n:"dissolve")[It feels good.](stop:)] 
+
+
+
+
+
+
+{(live: 31s)[(t8n:"dissolve")[(link: "Go back inside and return to the Quiz?")[
+  (set: $ending to it -1)(go-to: "aesResults")
+]](stop:)]}
+{(live: 31s)[(t8n:"dissolve")[(link: "Go back inside and return to the Home Page?")[
+  (go-to: "start")
+]](stop:)]}
+
+
+
+
+:: Porch {"position":"1525,1000","size":"100,100"}
+(live: 1s)[(t8n:"dissolve")[But that's boring.](stop:)]
+(live: 3s)[(t8n:"dissolve")[There's nothing to see.](stop:)]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(live: 7s)[(t8n:"dissolve")[(link: "Return to Quiz")[
+  (go-to: "aesResults")
+]](stop:)]
+(live: 7s)[(t8n:"dissolve")[(link: "Return to Home Page")[
+  (go-to: "start")
+]](stop:)]
+
+
+
+
+
+
+(live: 10s)[(t8n:"dissolve")[(link: "No. I really should take a break.")[
+  (go-to: "Break")
+]](stop:)]
+
+
+
+:: QUIZ: Everyone has a unique aesthetic! What's yours? [aesthetic] {"position":"1750,975","size":"100,100"}
+{(set: $aesA to 0)
+(set: $aesB to 0)
+(set: $aesC to 0)
+(set: $aesD to 0)
+(set: $clean to 0)
+(set: $dark to 0)
+(set: $coquette to 0)
+(set: $goblin to 0)
+[//Find your aesthetic! Show everyone who you really are!//]}
+
+
+(text-size: 1.1)[Wake up! It’s the first day of school, and first impressions matter! What outfit will you be wearing?]
+
+
+
+(link: "A) A sleek black tee, name brand jeans, and a gold jewelry set. And I think I’ll top it all off with a slick updo. Something casual, yet elegant.")[
+  (set: $aesA to+ 1)
+  (go-to: "aes2")
+]
+
+(link: "B) Hmm, this calls for cashmere. I think I'll wear my best sweater and plaid skirt beneath my vintage brown leather jacket.")[
+  (set: $aesB to+ 1)
+  (go-to: "aes2")
+]
+
+(link: "C) I’ve had this outfit picked out since last year! Picture this: a ruffled mini dress paired with a light pink cardigan, and a big hairbow to match! ")[
+  (set: $aesC to+ 1)
+  (go-to: "aes2")
+]
+
+(link: "D) I’ll layer my oversize flannel over a black long sleeve, and layer that with my patchwork overalls. And of course, no outfit is complete without my trusty hiking boots!")[
+  (set: $aesD to+ 1)
+  (go-to: "aes2")
+]
+
+
+
+:: QUIZ: Failed Relationships [failure] {"position":"2975,625","size":"100,100"}
+[//You're not getting any younger. Time to figure out why you can't make love last.//]
+
+
+(text-size: 1.1)[First: pick something sweet!]
+
+
+(link: "A)") [
+  (go-to: "fail2")
+]  <img src="images/twizz.png" alt="twizzlers">
+
+(link: "B)") [
+  (go-to: "fail2")
+]  <img src="images/dots.png" alt="dots">
+
+(link: "C)") [
+  (go-to: "fail2")
+]  <img src="images/swedfish.png" alt="swedfish">
+
+(link: "D)") [
+  (go-to: "fail2")
+]  <img src="images/mentos.png" alt="mentos">
+
+(link: "E)") [
+  (go-to: "fail2")
+]  <img src="images/hichew.png" alt="hichew">
+
+(link: "F)") [
+  (go-to: "fail2")
+]  <img src="images/peach.png" alt="peach">
+
+(link: "G)") [
+  (go-to: "fail2")
+]  <img src="images/gummybear.png" alt="gummybear">
+
+(link: "H)") [
+  (go-to: "fail2")
+]  <img src="images/fruitchews.png" alt="fruitchews">
+
+
+
+:: QUIZ: Love Language [language] {"position":"2975,325","size":"100,100"}
+{
+(set: $langA to 0)
+(set: $langB to 0)
+(set: $langC to 0)
+(set: $time to 0)
+(set: $words to 0)
+(set: $gift to 0)
+[//If you want to fall in love, first you need to know how to speak the language!//]}
+
+
+(text-size: 1.1)[Good morning, beautiful! Time to get out of bed. What are you waking up to?]
+
+
+(link: "A) To the sound of the custom alarm clock my friend bought me last Christmas. It has a photo of us and it plays my favorite song!")[
+  (set: $langA to it+ 1)
+  (go-to: "lang2")
+]
+
+(link: "B) The gentle light of my sunrise alarm clock. I love waking up slowwwwwwly and really savoring the moment.")[
+  (set: $langB to it+ 1)
+  (go-to: "lang2")
+]
+
+(link: "C) There’s nothing like motivational affirmations to get me out of bed! I recorded the most inspirational words I could find to use as my alarm. ")[
+  (set: $langC to it+ 1)
+  (go-to: "lang2")
+]
+
+
+
+:: QUIZ: Plan a dinner party and we'll tell you your celebrity soul mate! [dinner] {"position":"2950,50","size":"100,100"}
+{(set: $dinnerA to 0)
+(set: $dinnerB to 0)
+(set: $dinnerC to 0)
+(set: $dinnerD to 0)
+(set: $taylor to 0)
+(set: $bowie to 0)
+(set: $dwayne to 0)
+(set: $beyonce to 0)
+[//Choose wisely! This could determine your future spouse!//]}
+
+
+(text-size: 1.1) [First things first: what will your main course be?]
+
+
+(link: "A) Lucky Charms! We'll be having a goofy breakfast-for-dinner situation.")[
+  (set: $dinnerA to+ 1)
+  (go-to: "dinner2")
+]
+
+(link: "B) Teppanyaki-style, flame-grilled swordfish, where they set the fish on fire right in front of us. It's all about the spectacle.")[
+  (set: $dinnerB to+ 1)
+  (go-to: "dinner2")
+]
+
+(link: "C) A classic steak, with a wholesome spinach salad on the side. Hearty and healthy is the way I like to go.")[
+  (set: $dinnerC to+ 1)
+  (go-to: "dinner2")
+]
+
+(link: "D) Lobster risotto with golden truffle sauce! I want my main course to literally sparkle!")[
+  (set: $dinnerD to+ 1)
+  (go-to: "dinner2")
+]
+
+
+
+:: QUIZ: We can guess your favorite show in just FIVE questions! [show] {"position":"0,25","size":"100,100"}
+{(set: $comedy to 0)
+(set: $romance to 0)
+(set: $tech to 0)
+(set: $art to 0)
+(set: $showA to 0)
+(set: $showB to 0)
+(set: $showC to 0)
+(set: $showD to 0)
+[//Favorite show loading...//]}
+
+
+(text-size: 1.1)[Which book cover sparks your interest?]
+
+
+(link: "A)") [
+  (set: $showA to+ 1)
+  (go-to: "show2")
+]  <img src="seinfeld.jpg" alt="seinfeld">
+
+(link: "B)") [
+  (set: $showB to+ 1)
+  (go-to: "show2")
+]  <img src="love.jpg" alt="The love hypothesis">
+
+(link: "C)")[
+  (set: $showC to+ 1)
+  (go-to: "show2")
+]  <img src="images/androids.jpg" alt="Do Androids Dream">
+
+(link: "D)")[
+  (set: $showD to+ 1)
+  (go-to: "show2")
+] <img src="images/alice.jpg" alt="Alice">
+
+
+
+:: Try {"position":"375,300","size":"100,100"}
+(live: 1s)[(t8n:"dissolve")[The opening chapter is so long-winded. ](stop:)]
+
+(live: 3s)[(t8n:"dissolve")[I could be watching my new favorite show right now.](stop:)]
+
+
+
+
+
+
+
+
+
+
+
+(live: 7s)[(t8n:"dissolve")[(link: "Return to Quiz")[
+  (go-to: "showResults")
+]](stop:)]
+(live: 7s)[(t8n:"dissolve")[(link: "Return to Home Page")[
+  (go-to: "start")
+]](stop:)]
+
+
+
+
+(live: 10s)[(t8n:"dissolve")[(link: "Or...keep reading?")[
+  (go-to: "Keep")
+]](stop:)]
+
+
+
+:: \[Exit {"position":"1875,900","size":"100,100"}
+
+
+
+:: aes2 [aesthetic] {"position":"1750,1025","size":"100,100"}
+[//Find your aesthetic! Show everyone who you really are!//]
+
+
+(text-size: 1.1)[What is the ideal way to spend a rainy day?]
+
+
+(link: "A) Being stuck inside is just a chance to get my life together. I'll spend the afternoon doing pilates home workout videos, then reorganizing my closet.")[
+  (set: $aesA to it +1)
+  (go-to: "aes3")
+]
+
+(link: "B) I LIVE for stormy weather. You’ll find me gazing broodingly out the window, or else writing my novel in my leather-bound journal.")[
+  (set: $aesB to it + 1)
+  (go-to: "aes3")
+]
+
+(link: "C) I hate dreary weather, but I do love an excuse to watch old Disney Princess movies while baking a new cupcake recipe!")[
+  (set: $aesC to it + 1)
+  (go-to: "aes3")
+]
+
+(link: "D) I WILL BE JUMPING IN ALL THE PUDDLES. ANY OTHER ANSWER IS INCORRECT.")[
+  (set: $aesD to it + 1)
+  (go-to: "aes3")
+]
+
+
+
+:: aes3 [aesthetic] {"position":"1750,1050","size":"100,100"}
+[//Find your aesthetic! Show everyone who you really are!//]
+
+
+(text-size: 1.1)[Okay fancy pants, it's time for Prom! What will you be wearing?]
+
+
+(link: "A) A black satin minidress and pumps. Timeless, and easy to move around in! You won't catch me tripping on a huge skirt. ")[
+  (set: $aesA to it +1)
+  (go-to: "aes4")
+]
+
+(link: "B) A sweeping overcoat and a ruffled silk shirt, complete with a pocket watch that I will check mysteriously every twenty minutes. It's important that I exude an air of mystery.")[
+  (set: $aesB to it + 1)
+  (go-to: "aes4")
+]
+
+(link: "C) LACE. BOWS. BALL GOWN. THE FLOWERS WILL BE JEALOUS OF ME. ")[
+  (set: $aesC to it + 1)
+  (go-to: "aes4")
+]
+
+(link: "D) Ahhh, prom’s not for me. You can find doing a late night picnic in the woods instead. Wearing my grandpa’s sweater and my hiking boots, of course.")[
+  (set: $aesD to it + 1)
+  (go-to: "aes4")
+]
+
+
+:: aes4 [aesthetic] {"position":"1750,1075","size":"100,100"}
+[//Find your aesthetic! Show everyone who you really are!//]
+
+
+(text-size: 1.1)[Time for a coffee date! What’s your go-to order??]
+
+
+(link: "A) A classic cappuccino. Not too much sugar, just enough caffeine, it's something light to keep me going.")[
+  (set: $aesA to it +1)
+  (go-to: "aes5")
+]
+
+(link: "B) Earl gray tea with a warm croissant on the side--the perfect combination for reading Tolstoy.")[
+  (set: $aesB to it + 1)
+  (go-to: "aes5")
+]
+
+(link: "C) OOH get me a strawberry iced latte with three extra pumps of vanilla and also whip creme on top and also sprinkles, please! But no pastries this time, I'm trying to cut back on sugar.")[
+  (set: $aesC to it + 1)
+  (go-to: "aes5")
+]
+
+(link: "D) Hibiscus tea, or maybe rooibos depending on what I’m in the mood for, and a sandwich, as long as they have vegetarian options.")[
+  (set: $aesD to it + 1)
+  (go-to: "aes5")
+]
+
+
+:: aes5 [aesthetic] {"position":"1750,1100","size":"100,100"}
+[//Find your aesthetic! Show everyone who you really are!//]
+
+
+(text-size: 1.1)[Prom was fun, but PJ day is even better! What kind of pajamas are you pulling up to class in?]
+
+
+(link: "A) A pair of white sweatpants, a clean white top, and my best pair of Uggs. Now everyone will know I really do wake up this put together!")[
+  (set: $aesA to it +1)
+  (go-to: "aesResults")
+]
+
+(link: "B) Uh, no thanks. Wearing pajamas would ruin my mystique. I'll be in brown slacks, a sweater vest and a tie.")[
+  (set: $aesB to it+ 1)
+  (go-to: "aesResults")
+]
+
+(link: "C) I have the dreamiest pink silk nightgown! And I'll match it with fuzzy legwarmers, ballet flats and a satin eye mask. Sure, I don’t actually wear this to sleep, but I’m not missing an opportunity to dress cute!")[
+  (set: $aesC to it + 1)
+  (go-to: "aesResults")
+]
+
+(link: "D) A XXXXXXL graphic tee of a beetle, plus my green flannel PJ pants. And I will be bringing my blanket, no one can stop me.")[
+  (set: $aesD to it + 1)
+  (go-to: "aesResults")
+]
+
+
+:: aesResults [aesthetic] {"position":"1750,1125","size":"100,100"}
+{
+(text-size: 1.3)[(if: $aesA is $aesB and $aesA is 2)[
+  (go-to: "cleanDark")
+]
+(else-if: $aesA is $aesC and $aesA is 2)[
+  (go-to: "cleanCoquette")
+]
+(else-if: $aesA is $aesD and $aesA is 2)[
+  (go-to: "cleanGoblin")
+]
+(else-if: $aesB is $aesC and $aesB is 2)[
+  (go-to: "darkCoquette")
+]
+(else-if: $aesB is $aesD and $aesB is 2)[
+  (go-to: "darkGoblin")
+]
+(else-if: $aesC is $aesD and $aesC is 2)[
+  (go-to: "coquetteGoblin")
+]
+(else-if: $aesA > $aesB and $aesA > $aesC and $aesA > $aesD)[Clean Girl (set: $clean to 1)]
+
+(else-if: $aesB> $aesA and $aesB > $aesC and $aesB > $aesD)[Dark Academia (set: $dark to 1)]
+
+(else-if: $aesC > $aesA and $aesC > $aesB and $aesC > $aesD) [Coquette (set: $coquette to 1)]
+
+(else-if: $aesD > $aesA and $aesD > $aesB and $aesD > $aesC) [Goblincore (set: $goblin to 1)]]
+}
+
+
+
+
+{(link: "RECOMMENDED QUIZ: We already know your strongest personality trait. Discover it for yourself in less than five minutes!")[
+  (if: $clean is 1)[(go-to: "personalityClean")]
+  (else-if: $dark is 1)[(go-to: "personalityDark")]
+   (else-if: $coquette is 1)[(go-to: "personalityCoquette")]
+     (else-if: $goblin is 1)[(go-to: "personalityGoblin")]]}
+
+{(link: "Return to Home Page")[
+  (go-to: "start")
+]}
+
+{(if: $walk is 0)[(live: 3s)[(t8n:"dissolve")[(link: "Go for a walk?")[
+  (go-to: "Go for a walk")
+]](stop:)]]}
+
+
+:: bowieBeyonce [dinner] {"position":"3175,275","size":"100,100"}
+{(set: $dinnerA to 0)
+(set: $dinnerB to 0)
+(set: $dinnerC to 0)
+(set: $dinnerD to 0)
+[//Choose wisely! This could determine your future spouse!//]}
+
+
+(text-size: 1.1)[Now, for one final question to determine your fate...]
+
+
+(link: "A) A vodka-fueled dance battle is the best way to aid digestion, and I’d die on that hill. ")[
+  (set: $dinnerB to it +5)
+  (go-to: "dinnerResults")
+]
+
+(link: "B) It’s best to have something light to ease the stomach, such as a gourmet gold-infused rose petal digestif!")[
+  (set: $dinnerD to it +5)
+  (go-to: "dinnerResults")
+]
+
+
+:: bowieDwayne [dinner] {"position":"3150,250","size":"100,100"}
+{(set: $dinnerA to 0)
+(set: $dinnerB to 0)
+(set: $dinnerC to 0)
+(set: $dinnerD to 0)
+[//Choose wisely! This could determine your future spouse!//]}
+
+
+(text-size: 1.1)[Now, for one final question to determine your fate...]
+
+
+(link: "A) A vodka-fueled dance battle is the best way to aid digestion, and I’d die on that hill. ")[
+  (set: $dinnerB to it +5)
+  (go-to: "dinnerResults")
+]
+
+(link: "B) I always like to go for a walk after a hearty meal–why eat so well if not to enjoy some movement and feel strong afterward? ")[
+  (set: $dinnerC to it +5)
+  (go-to: "dinnerResults")
+]
+
+
+:: careerResults [career] {"position":"25,700","size":"100,100"}
+{(set: $ending to it +1)
+(live: 1s)[(t8n:"dissolve")[Hold on.](stop:)]}
+
+(live: 3s)[(t8n:"dissolve")[There's no need for any more questions.](stop:)]
+
+{(live: 5s)[(t8n:"dissolve")[(if: $comedy is 1 and $stand is 1)[We already know you were meant to be the head writer for SNL.]
+(else-if: $romance is 1 and $write is 1)[We already know you were meant to be a world-class dating coach.]
+(else-if: $tech is 1 and $game is 1)[We already know you were meant to be an Apple engineer.]
+(else-if: $art is 1 and $paint is 1)[We already know you were meant to be a children's book illustator.]
+
+(else-if: $comedy is 1 and $write is 1) [Modern family? Romance writing? You're all over the place! Not even we can tell who you are! If you can't figure this out, how will you ever find a stable career?]
+(else-if: $comedy is 1 and $game is 1) [Modern Family? Video games? You're all over the place! Not even we can tell who you are! If you can't figure this out, how will you ever find a stable career?]
+(else-if: $comedy is 1 and $paint is 1) [Modern Family? Water Color Painting? You're all over the place! Not even we can tell who you are! If you can't figure this out, how will you ever find a stable career?]
+
+(else-if: $romance is 1 and $stand is 1) [The Bachelorette? Stand Up Comedy? You're all over the place! Not even we can tell who you are! If you can't figure this out, how will you ever find a stable career?]
+(else-if: $romance is 1 and $game is 1) [The Bachelorette? Video Games? You're all over the place! Not even we can tell who you are! If you can't figure this out, how will you ever find a stable career?]
+(else-if: $romance is 1 and $paint is 1) [The Bachelorette? Water Color Painting? You're all over the place! Not even we can tell who you are! If you can't figure this out, how will you ever find a stable career?]
+
+(else-if: $tech is 1 and $stand is 1) [Silo? Stand Up Comedy? You're all over the place! Not even we can tell who you are! If you can't figure this out, how will you ever find a stable career?]
+(else-if: $tech is 1 and $write is 1) [Silo? Romance Writing? You're all over the place! Not even we can tell who you are! If you can't figure this out, how will you ever find a stable career?]
+(else-if: $tech is 1 and $paint is 1) [Silo? Water Color Painting? You're all over the place! Not even we can tell who you are! If you can't figure this out, how will you ever find a stable career?]
+
+(else-if: $art is 1 and $stand is 1) [Avatar? Stand Up Comedy? You're all over the place! Not even we can tell who you are! If you can't figure this out, how will you ever find a stable career?]
+(else-if: $art is 1 and $game is 1) [Avatar? Video Games? You're all over the place! Not even we can tell who you are! If you can't figure this out, how will you ever find a stable career?]
+(else-if: $art is 1 and $write is 1) [Avatar? Romance Writing? You're all over the place! Not even we can tell who you are! If you can't figure this out, how will you ever find a stable career?]](stop:)]
+}
+
+
+
+
+
+
+
+
+{(live: 9s)[(t8n:"dissolve")[(link: "Return to Home Page")[
+  (go-to: "start")
+]](stop:)]}
+
+
+
+
+
+
+:: cleanCoquette [aesthetic] {"position":"1875,1100","size":"100,100"}
+{(set: $aesA to 0)
+(set: $aesB to 0)
+(set: $aesC to 0)
+(set: $aesD to 0)
+[//Find your aesthetic! Show everyone who you really are!//]}
+
+
+(text-size: 1.1)[Now, for the most important question: what is your most prized accessory?]
+
+
+(link: "A) My white Stanley! Nothing is more stylish than a hydrated queen. ")[
+  (set: $aesA to it +5)
+  (go-to: "aesResults")
+]
+
+(link: "B) I try my best never to leave home without a bouquet of fresh peonies!")[
+  (set: $aesC to it +5)
+  (go-to: "aesResults")
+]
+
+
+  
+
+
+
+:: cleanDark [aesthetic] {"position":"1800,1075","size":"100,100"}
+{(set: $aesA to 0)
+(set: $aesB to 0)
+(set: $aesC to 0)
+(set: $aesD to 0)
+[//Find your aesthetic! Show everyone who you really are!//]}
+
+
+(text-size: 1.1)[Now, for the most important question: what is your most prized accessory?]
+
+
+(link: "A) My white Stanley! Nothing is more stylish than a hydrated queen. ")[
+  (set: $aesA to it +5)
+  (go-to: "aesResults")
+]
+
+(link: "B) An outfit is never complete without a pair of wire frame glasses! (No one needs to know that I have twenty-twenty vision)")[
+  (set: $aesB to it +5)
+  (go-to: "aesResults")
+]
+
+
+  
+
+
+
+:: cleanGoblin [aesthetic] {"position":"1900,1125","size":"100,100"}
+{(set: $aesA to 0)
+(set: $aesB to 0)
+(set: $aesC to 0)
+(set: $aesD to 0)
+[//Find your aesthetic! Show everyone who you really are!//]}
+
+
+(text-size: 1.1)[Now, for the most important question: what is your most prized accessory?]
+
+
+(link: "A) My white Stanley! Nothing is more stylish than a hydrated queen. ")[
+  (set: $aesA to it +5)
+  (go-to: "aesResults")
+]
+
+(link: "B) A pair of pocket sized binoculars! There are critters everywhere, and I want to be able to look at all of them!")[
+  (set: $aesD to it +5)
+  (go-to: "aesResults")
+]
+
+
+  
+
+
+
+:: cleanMental [psych] {"position":"1600,1700","size":"100,100"}
+{(set: $clean to 3)
+[//This will explain everything.//]}
+
+(text-size: 1.1)[What’s your deepest fear?]
+
+
+(live: 1s)[(t8n:"dissolve")[(link: "A) Losing control of your life.")[
+  (go-to: "psychResults")
+]](stop:)]
+(live: 1.5s)[(t8n:"dissolve")[(link: "B) Losing control of your life.")[
+  (go-to: "psychResults")
+]](stop:)]
+(live: 2s)[(t8n:"dissolve")[(link: "C) Losing control of your life.")[
+  (go-to: "psychResults")
+]](stop:)]
+(live: 2.5s)[(t8n:"dissolve")[(link: "D) Losing control of your life.")[
+  (go-to: "psychResults")
+]](stop:)]
+
+
+:: comFan [show] {"position":"125,150","size":"100,100"}
+{
+(set: $showA to 0)
+(set: $showB to 0)
+(set: $showC to 0)
+(set: $showD to 0)
+[//Favorite show loading...//]}
+
+
+(text-size: 1.1)[Surprise! To show our appreciation, we're including a free magazine subscription with your new show recommendation!]
+
+[Which magazine are you subscribing to??]
+
+
+(link: "A)")[
+  (set: $showA to it +5)
+  (go-to: "showResults")
+] <img src="images/funny.jpg" alt="funny">
+
+(link: "B)")[
+  (set: $showD to it +5)
+  (go-to: "showResults")
+] <img src="images/fairytale.png" alt="fairytale">
+
+
+
+
+:: comRom [show] {"position":"75,100","size":"100,100"}
+{
+(set: $showA to 0)
+(set: $showB to 0)
+(set: $showC to 0)
+(set: $showD to 0)
+[//Favorite show loading...//]}
+
+
+(text-size: 1.1)[Surprise! To show our appreciation, we're including a free magazine subscription with your new show recommendation!]
+
+[Which magazine are you subscribing to??]
+
+
+(link: "A)")[
+  (set: $showA to it +5)
+  (go-to: "showResults")
+] <img src="images/funny.jpg" alt="funny">
+
+(link: "B)")[
+  (set: $showB to it +5)
+  (go-to: "showResults")
+] <img src="images/knot.jpg" alt="knot">
+
+
+
+
+:: comSci [show] {"position":"100,125","size":"100,100"}
+{
+(set: $showA to 0)
+(set: $showB to 0)
+(set: $showC to 0)
+(set: $showD to 0)
+[//Favorite show loading...//]}
+
+
+(text-size: 1.1)[Surprise! To show our appreciation, we're including a free magazine subscription with your new show recommendation!]
+
+[Which magazine are you subscribing to??]
+
+
+(link: "A)")[
+  (set: $showA to it +5)
+  (go-to: "showResults")
+] <img src="images/funny.jpg" alt="funny">
+
+(link: "B)")[
+  (set: $showC to it +5)
+  (go-to: "showResults")
+] <img src="images/wired.jpg" alt="wired">
+
+
+
+
+:: coquetteGoblin [aesthetic] {"position":"1975,1200","size":"100,100"}
+{(set: $aesA to 0)
+(set: $aesB to 0)
+(set: $aesC to 0)
+(set: $aesD to 0)
+[//Find your aesthetic! Show everyone who you really are!//]}
+
+
+(text-size: 1.1)[Now, for the most important question: what is your most prized accessory?]
+
+
+(link: "A) I try my best never to leave home without a bouquet of fresh peonies!")[
+  (set: $aesC to it +5)
+  (go-to: "aesResults")
+]
+
+(link: "B) A pair of pocket sized binoculars! I want to be able to look at all the critters.")[
+  (set: $aesD to it +5)
+  (go-to: "aesResults")
+]
+
+
+  
+
+
+
+:: coquetteMental [psych] {"position":"1800,1700","size":"100,100"}
+{(set: $coquette to 3)
+[//This will explain everything.//]}
+
+(text-size: 1.1)[What’s your deepest fear?]
+
+
+(live: 1s)[(t8n:"dissolve")[(link: "A) Not being beautiful enough to be worthy of attention.")[
+  (go-to: "psychResults")
+]](stop:)]
+(live: 1.5s)[(t8n:"dissolve")[(link: "B) Not being beautiful enough to be worthy of attention.")[
+  (go-to: "psychResults")
+]](stop:)]
+(live: 2s)[(t8n:"dissolve")[(link: "C) Not being beautiful enough to be worthy of attention.")[
+  (go-to: "psychResults")
+]](stop:)]
+(live: 2.5s)[(t8n:"dissolve")[(link: "D) Not being beautiful enough to be worthy of attention.")[
+  (go-to: "psychResults")
+]](stop:)]
+
+
+:: darkCoquette [aesthetic] {"position":"1925,1150","size":"100,100"}
+{(set: $aesA to 0)
+(set: $aesB to 0)
+(set: $aesC to 0)
+(set: $aesD to 0)
+[//Find your aesthetic! Show everyone who you really are!//]}
+
+
+(text-size: 1.1)[Now, for the most important question: what is your most prized accessory?]
+
+
+(link: "A) An outfit is never complete without a pair of wire frame glasses! (No one needs to know that I have twenty-twenty vision)")[
+  (set: $aesB to it +5)
+  (go-to: "aesResults")
+]
+
+(link: "B) I try my best never to leave home without a bouquet of fresh peonies!")[
+  (set: $aesC to it +5)
+  (go-to: "aesResults")
+]
+
+
+  
+
+
+
+:: darkGoblin [aesthetic] {"position":"1950,1175","size":"100,100"}
+{(set: $aesA to 0)
+(set: $aesB to 0)
+(set: $aesC to 0)
+(set: $aesD to 0)
+[//Find your aesthetic! Show everyone who you really are!//]}
+
+
+(text-size: 1.1)[Now, for the most important question: what is your most prized accessory?]
+
+
+(link: "A) An outfit is never complete without a pair of wire frame glasses! (No one needs to know that I have twenty-twenty vision)")[
+  (set: $aesB to it +5)
+  (go-to: "aesResults")
+]
+
+(link: "B) A pair of pocket sized binoculars! I want to be able to look at all the critters.")[
+  (set: $aesD to it +5)
+  (go-to: "aesResults")
+]
+
+
+  
+
+
+
+:: darkMental [psych] {"position":"1700,1700","size":"100,100"}
+{(set: $dark to 3)
+[//This will explain everything.//]}
+
+(text-size: 1.1)[What’s your deepest fear?]
+
+
+(live: 1s)[(t8n:"dissolve")[(link: "A) Being perceived as less than.")[
+  (go-to: "psychResults")
+]](stop:)]
+(live: 1.5s)[(t8n:"dissolve")[(link: "B) Being perceived as less than.")[
+  (go-to: "psychResults")
+]](stop:)]
+(live: 2s)[(t8n:"dissolve")[(link: "C) Being perceived as less than.")[
+  (go-to: "psychResults")
+]](stop:)]
+(live: 2.5s)[(t8n:"dissolve")[(link: "D) Being perceived as less than.")[
+  (go-to: "psychResults")
+]](stop:)]
+
+
+:: dinner2 [dinner] {"position":"2975,75","size":"100,100"}
+[//Choose wisely! This could determine your future spouse!//]
+
+
+(text-size: 1.1)[Great! Now that that's decided, let's go back a step: What appetizers will you offer?]
+
+
+(link: "A) Who needs appetizers? I just want a fun, down-to-earth get together with friends!")[
+  (set: $dinnerA to it +1)
+  (go-to: "dinner3")
+]
+
+(link: "B) Ghost pepper and pineapple kebabs! I want my dinner to be sensational!")[
+  (set: $dinnerB to it + 1)
+  (go-to: "dinner3")
+]
+
+(link: "C) Some crusty, whole grain bread to dip in a light soup will round out the meal perfectly!")[
+  (set: $dinnerC to it + 1)
+  (go-to: "dinner3")
+]
+
+(link: "D) A dazzling charcuterie board full of caviar, gourmet cheese, and fresh figs. Only the best for my guests!")[
+  (set: $dinnerD to it + 1)
+  (go-to: "dinner3")
+]
+
+
+
+:: dinner3 [dinner] {"position":"2975,100","size":"100,100"}
+[//Choose wisely! This could determine your future spouse!//]
+
+
+(text-size: 1.1)[Perfect! Now for dessert!]
+
+
+(link: "A) After dinner, we'll all crowd into the kitchen and make chocolate chip pancakes together!!")[
+  (set: $dinnerA to it +1)
+  (go-to: "dinner4")
+]
+
+(link: "B) Bourbon ice cream with a bitter dark chocolate drizzle! And for those bold enough to try, sour gummy worms on top!")[
+  (set: $dinnerB to it + 1)
+  (go-to: "dinner4")
+]
+
+(link: "C) Normally I try to avoid added sugar, but a great party deserves a treat! And there's nothing better than a classic apple pie!")[
+  (set: $dinnerC to it + 1)
+  (go-to: "dinner4")
+]
+
+(link: "D) My guests deserve nothing less than Mille-Feuille with Ruby Sembikiya Queen Strawberries on the side")[
+  (set: $dinnerD to it + 1)
+  (go-to: "dinner4")
+]
+
+
+:: dinner4 [dinner] {"position":"2975,150","size":"100,100"}
+[//Choose wisely! This will determine your future spouse!//]
+
+
+(text-size: 1.1)[Yum! You have some lucky guests. Speaking of which, who ARE you inviting?]
+
+
+(link: "A) Just my close circle of friends. Intimacy and authenticity are important to me--almost as important to me as making a mess and sharing lots of laughs!")[
+  (set: $dinnerA to it +1)
+  (go-to: "dinner5")
+]
+
+(link: "B) Anyone and everyone! I want my kitchen full of the craziest characters to ever roam the city!")[
+  (set: $dinnerB to it + 1)
+  (go-to: "dinner5")
+]
+
+(link: "C) My family. There's nothing more important for a long happy life than sharing a healthy meal with your loved ones.")[
+  (set: $dinnerC to it + 1)
+  (go-to: "dinner5")
+]
+
+(link: "D) Hmm...I haven't given it much thought. Maybe just the British royal family, the Pope, the entire cast of Titanic, and Gigi Hadid.")[
+  (set: $dinnerD to it + 1)
+  (go-to: "dinner5")
+]
+
+
+:: dinner5 [dinner] {"position":"2975,175","size":"100,100"}
+[//Choose wisely! This could determine your future spouse!//]
+
+
+(text-size: 1.1)[Last but not least: venue! Where will you have your fabulous party?]
+
+
+(link: "A) My apartment, where else? My friends will be there all day anyway, jamming out and perfecting our lattes. Why make everyone move? ")[
+  (set: $dinnerA to it +1)
+  (go-to: "dinnerResults")
+]
+
+(link: "B) Is it possible to eat dinner while also actively skydiving? Hmm. I guess we'll find out! ")[
+  (set: $dinnerB to it +1)
+  (go-to: "dinnerResults")
+]
+
+(link: "C) Out on the back patio of my beautiful ranch property. I want to soak in the good company as I soak in the sunshine and fresh air! ")[
+  (set: $dinnerC to it +1)
+  (go-to: "dinnerResults")
+]
+
+(link: "D) If the Louvre is already rented out, then I suppose the Met will do.")[
+  (set: $dinnerD to it +1)
+  (go-to: "dinnerResults")
+]
+
+
+:: dinnerResults [dinner] {"position":"2975,200","size":"100,100"}
+{(text-size: 1.3)[Your celebrity soulmate is 
+(if: $dinnerA is $dinnerB and $dinnerA is 2)[
+  (go-to: "taylorBowie")
+]
+(else-if: $dinnerA is $dinnerC and $dinnerA is 2)[
+  (go-to: "taylorDwayne")
+]
+(else-if: $dinnerA is $dinnerD and $dinnerA is 2)[
+  (go-to: "taylorBeyonce")
+]
+(else-if: $dinnerB is $dinnerC and $dinnerB is 2)[
+  (go-to: "bowieDwayne")
+]
+(else-if: $dinnerB is $dinnerD and $dinnerB is 2)[
+  (go-to: "bowieBeyonce")
+]
+(else-if: $dinnerC is $dinnerD and $dinnerC is 2)[
+  (go-to: "dwayneBeyonce")
+]
+
+(else-if: $dinnerA > $dinnerB and $dinnerA > $dinnerC and $dinnerA > $dinnerD)[Taylor Swift (set: $taylor to 1)]
+
+(else-if: $dinnerB> $dinnerA and $dinnerB > $dinnerC and $dinnerB > $dinnerD)[David Bowie (set: $bowie to 1)]
+
+(else-if: $dinnerC > $dinnerA and $dinnerC > $dinnerB and $dinnerC > $dinnerD) [Dwayne 'The Rock' Johnson (set: $dwayne to 1)]
+
+(else-if: $dinnerD > $dinnerA and $dinnerD > $dinnerB and $dinnerD > $dinnerC) [Beyonce (set: $beyonce to 1)]]
+}
+
+
+
+
+(link: "RECOMMENDED QUIZ: Looking for love? Tell us your morning routine, and we’ll tell you your love language!")[
+  (go-to: "QUIZ: Love Language")
+]
+
+(link: "Return to Home Page")[
+  (go-to: "start")
+]
+
+(if: $friend is 0)[(live: 3s)[(t8n:"dissolve")[(link: "Call a friend?")[
+  (go-to: "Call a friend?")
+]](stop:)]]
+
+
+:: dwayneBeyonce [dinner] {"position":"3200,300","size":"100,100"}
+{
+(set: $dinnerA to 0)
+(set: $dinnerB to 0)
+(set: $dinnerC to 0)
+(set: $dinnerD to 0)
+[//Choose wisely! This could determine your future spouse!//]}
+
+
+(text-size: 1.1)[Now, for one final question to determine your fate...]
+
+
+(link: "A) I always like to go for a walk after a hearty meal–why eat so well if not to enjoy some movement and feel strong afterward? ")[
+  (set: $dinnerC to it +5)
+  (go-to: "dinnerResults")
+]
+
+(link: "B) It’s best to have something light to ease the stomach, such as a gourmet gold-infused rose petal digestif!")[
+  (set: $dinnerD to it +5)
+  (go-to: "dinnerResults")
+]
+
+
+
+
+:: fail2 [failure] {"position":"2975,675","size":"100,100"}
+[//You're not getting any younger. Time to figure out why you can't make love last.//]
+
+
+(text-size: 1.1)[Next: pick something sour!]
+
+
+(link: "A)") [
+  (go-to: "failResults")
+]  <img src="images/watermelon.png" alt="watermelon">
+
+(link: "B)") [
+  (go-to: "failResults")
+]  <img src="images/starburst.png" alt="starburst">
+
+(link: "C)") [
+  (go-to: "failResults")
+]  <img src="images/mike.png" alt="mike">
+
+(link: "D)") [
+  (go-to: "failResults")
+]  <img src="images/tart.png" alt="tart">
+
+(link: "E)") [
+  (go-to: "failResults")
+]  <img src="images/nerds.png" alt="nerds">
+
+(link: "F)") [
+  (go-to: "failResults")
+]  <img src="images/worms.png" alt="worms">
+
+(link: "G)") [
+  (go-to: "failResults")
+]  <img src="images/patchkids.png" alt="patchkids">
+
+(link: "H)") [
+  (go-to: "failResults")
+]  <img src="images/skittles.png" alt="skittles">
+
+
+
+:: failResults [failure] {"position":"2975,700","size":"100,100"}
+{(set: $ending to it +1)
+(text-size: 1.3)[No wonder you're so alone! People find you (if: $time is $taylor and $time is 1)[clingy.]
+(else-if: $time is $bowie and $time is 1) [overwhelming.]
+(else-if: $time is $dwayne and $time is 1) [controlling.]
+(else-if: $time is $beyonce and $time is 1) [to be high maintenance.]
+
+(else-if: $words is $taylor and $words is 1) [to be a people pleaser.]
+(else-if: $words is $bowie and $words is 1) [moody.]
+(else-if: $words is $dwayne and $words is 1) [gullible.]
+(else-if: $words is $beyonce and $words is 1) [self-centered.]
+
+(else-if: $gift is $taylor and $gift is 1) [disorganized.]
+(else-if: $gift is $bowie and $gift is 1) [manipulative.]
+(else-if: $gift is $dwayne and $gift is 1) [uncommunicative.]
+(else-if: $gift is $beyonce and $gift is 1) [materialistic.]]}
+
+
+
+
+{(link: "Return to Home Page")[
+  (go-to: "start")
+]}
+
+
+
+
+:: goblinMental [psych] {"position":"1900,1700","size":"100,100"}
+{(set: $goblin to 3)
+[//This will explain everything.//]}
+
+(text-size: 1.1)[What’s your deepest fear?]
+
+
+(live: 1s)[(t8n:"dissolve")[(link: "A) Other people and their crushing expectations. ")[
+  (go-to: "psychResults")
+]](stop:)]
+(live: 1.5s)[(t8n:"dissolve")[(link: "B) Other people and their crushing expectations. ")[
+  (go-to: "psychResults")
+]](stop:)]
+(live: 2s)[(t8n:"dissolve")[(link: "C) Other people and their crushing expectations. ")[
+  (go-to: "psychResults")
+]](stop:)]
+(live: 2.5s)[(t8n:"dissolve")[(link: "D) Other people and their crushing expectations. ")[
+  (go-to: "psychResults")
+]](stop:)]
+
+
+:: hobby [hobby] {"position":"25,375","size":"100,100"}
+{(set: $stand to 0)
+(set: $write to 0)
+(set: $game to 0)
+(set: $paint to 0)
+(set: $hobbyA to 0)
+(set: $hobbyB to 0)
+(set: $hobbyC to 0)
+(set: $hobbyD to 0)
+[//New hobby loading...//]}
+
+
+(text-size: 1.1)[Would you rather:]
+
+
+(link: "A) Have to spontaneously perform improv in the middle of Times Square") [
+  (set: $hobbyA to it+ 1)
+  (go-to: "hobby2")
+]  
+
+(link: "B) Elope with the next person to walk through the door") [
+  (set: $hobbyB to it+ 1)
+  (go-to: "hobby2")
+]  
+
+(link: "B) Wake up inside a video game")[
+  (set: $hobbyC to it+ 1)
+  (go-to: "hobby2")
+]  
+
+(link: "D) Suddenly be possessed by the spirit of Bob Ross")[
+  (set: $hobbyD to it+ 1)
+  (go-to: "hobby2")
+] 
+
+
+
+:: hobby2 [hobby] {"position":"25,425","size":"100,100"}
+[//New hobby loading...//]
+
+
+(text-size: 1.1)[Would you rather:]
+
+
+(link: "A) Only be able to talk in puns for the rest of your life") [
+  (set: $hobbyA to it+ 1)
+  (go-to: "hobby3")
+] 
+
+(link: "B) Only be able to talk in pick-up lines for the rest of your life") [
+  (set: $hobbyB to it+ 1)
+  (go-to: "hobby3")
+]  
+
+(link: "C) Only be able to talk in binary code for the rest of your life")[
+  (set: $hobbyC to it+ 1)
+  (go-to: "hobby3")
+]  
+
+(link: "D) Only be able to communicate through fingerpainting for the rest of your life")[
+  (set: $hobbyD to it+ 1)
+  (go-to: "hobby3")
+] 
+
+
+
+:: hobby3 [hobby] {"position":"25,500","size":"100,100"}
+[//New hobby loading...//]
+
+
+(text-size: 1.1)[Would you rather:]
+
+
+(link: "A) Eat laffy-taffys for every meal.") [
+  (set: $hobbyA to it + 1)
+  (go-to: "hobbyResults")
+] 
+
+(link: "B) Have Valentine’s chocolates for breakfast, lunch and dinner.") [
+  (set: $hobbyB to it+ 1)
+  (go-to: "hobbyResults")
+]  
+
+(link: "C) Get energy through a charging cable instead of food.")[
+  (set: $hobbyC to it+ 1)
+  (go-to: "hobbyResults")
+]  
+
+(link: "D) Have to make a sculpture out of every meal before you eat it. ")[
+  (set: $hobbyD to it+ 1)
+  (go-to: "hobbyResults")
+] 
+
+
+
+:: hobbyResults [hobby] {"position":"25,550","size":"100,100"}
+//The new hobby you should take up is...//
+
+{(text-size: 1.3)[
+(if: $hobbyA is $hobbyB and $hobbyC is $hobbyA and $hobbyA is 1)[
+  (go-to: "standWriteGame")
+]
+(else-if: $hobbyA is $hobbyC and $hobbyA is $hobbyD and $hobbyA is 1)[
+  (go-to: "standGamePaint")
+]
+(else-if: $hobbyA is $hobbyB and $hobbyA is $hobbyD and $hobbyA is 1)[
+  (go-to: "standWritePaint")
+]
+(else-if: $hobbyB is $hobbyC and $hobbyB is $hobbyD and $hobbyB is 1)[
+  (go-to: "writeGamePaint")
+]
+
+(else-if: $hobbyA > $hobbyB and $hobbyA > $hobbyC and $hobbyA > $hobbyD)[Stand Up Comedy (set: $stand to 1)]
+
+(else-if: $hobbyB> $hobbyA and $hobbyB > $hobbyC and $hobbyB > $hobbyD)[Romance Novel Writing (set: $write to 1)]
+
+(else-if: $hobbyC > $hobbyA and $hobbyC > $hobbyB and $hobbyC > $hobbyD) [Video Games (set: $game to 1)]
+
+(else-if: $hobbyD > $hobbyA and $hobbyD > $hobbyB and $hobbyD > $hobbyC) [Water Color Painting (set: $paint to 1)]]
+}
+
+
+
+
+{(link: "RECOMMENDED QUIZ: Everyone has a career designed just for them! Play this or that to find yours!")[
+  (go-to: "careerResults")
+]}
+
+{(link: "Return to Home Page")[
+  (go-to: "start")
+]}
+
+
+
+:: lang2 [language] {"position":"2975,375","size":"100,100"}
+[//If you want to fall in love, first you need to know how to speak the language!//]
+
+
+(text-size: 1.1)[Now that you’re starting to feel more awake, what’s the first thing you do?]
+
+
+(link: "A) I make myself some coffee in my “World’s Best Neighbor” travel mug, and of course, I make some to bring to my neighbor, too. We both have busy days ahead of us!")[
+  (set: $langA to it + 1)
+  (go-to: "lang3")
+]
+
+(link: "B) I sit on my meditation pillow and practice some mindfulness. My day always goes better when I spend some time with myself.")[
+  (set: $langB to it + 1)
+  (go-to: "lang3")
+]
+
+(link: "C) I open my journal to a fresh page and jot down my hopes for the day. I find it so much easier to get what I want out of a day when I put it into words!")[
+  (set: $langC to it + 1)
+  (go-to: "lang3")
+]
+
+
+
+:: lang3 [language] {"position":"2975,450","size":"100,100"}
+[//If you want to fall in love, first you need to know how to speak the language!//]
+
+
+(text-size: 1.1)[You’re really awake now, and ready to get moving! What’s the best way to get your blood flowing in the morning?]
+
+
+(link: "A) My cousin gifted me a membership to a yoga studio down the street, so I always walk there after breakfast and do some window shopping at the cute shops along the way! I already have so many ideas for what to get people for Christmas.")[
+  (set: $langA to it+ 1)
+  (go-to: "langResults")
+]
+
+(link: "B) I always go for a run with a buddy of mine. We keep it at a conversational pace so that we can update each other on everything happening in our lives.")[
+  (set: $langB to it + 1)
+  (go-to: "langResults")
+]
+
+(link: "C) Morning time is the best time to GET HYPE. I always blast pop music with inspirational lyrics and dance around until I feel so motivated I could explode!!")[
+  (set: $langC to it + 1)
+  (go-to: "langResults")
+]
+
+
+
+:: langResults [language] {"position":"2975,500","size":"100,100"}
+{(text-size: 1.3)[Your love language is 
+(if: $langA is 1 and $langB is 1 and $langC is 1)[
+  (go-to: "langTie")
+]
+
+(else-if: $langA is > $langB and $langA > $langC) [giving and recieving gifts (set: $gift to 1)]
+
+(else-if: $langB is > $langA and $langB > $langC) [quality time (set: $time to 1)]
+
+(else-if: $langC is > $langB and $langC > $langA) [words of affirmation (set: $words to 1)]]}
+
+
+
+
+(link: "RECOMMENDED QUIZ: Still no luck finding love? Make a candy salad to find out why your relationships never last!!")[
+  (go-to: "QUIZ: Failed Relationships")
+]
+
+(link: "Return to Home Page")[
+  (go-to: "start")
+]
+
+
+
+
+:: langTie [language] {"position":"3025,400","size":"100,100"}
+{(set: $langA to 0)
+(set: $langB to 0)
+(set: $langC to 0)
+[//If you want to fall in love, first you need to know how to speak the language!//]}
+
+
+(text-size: 1.1)[Now, for the hardest question of all: is breakfast really the most important meal of the day?]
+
+
+(link: "A) YES!! Food is a gift that I give to my body, which means breakfast makes every morning pretty much Christmas. Also, when else would I use the waffle iron my parents gave me?")[
+  (set: $langA to it +5)
+  (go-to: "langResults")
+]
+
+(link: "B) Breakfast? Not so much. Brunch? Absolutely! It’s the perfect excuse to catch up with a friend you haven’t seen in awhile! ")[
+  (set: $langB to it +5)
+  (go-to: "langResults")
+]
+
+(link: "C) Nah, I’m not a big breakfast person. Usually I’ll have a granola bar or protein shake on my way out the door. Just reading all the nutritious ingredients on the wrapper is enough breakfast for me!")[
+  (set: $langC to it +5)
+  (go-to: "langResults")
+]
+
+
+
+:: pcg2 [trait] {"position":"1525,1400","size":"100,100"}
+[//We know who you are. Time for you to get the memo.//]
+
+(text-size: 1.1)[What’s your favorite way to spend time with friends?]
+
+{(link: "A) Working on our projects together in a coffee shop. True friends help each other hit their goals.")[(go-to: "pcg3")
+]}
+
+{B) Debating the significance of the color red in Dracula. One day I’ll convince them I’m right.
+(click-replace: "B) Debating the significance of the color red in Dracula. One day I’ll convince them I’m right.")[That's not something someone with a Clean Girl aesthetic would do.]}
+
+{C) My friends and I will never outgrow tea parties!! We will sip tea in tiny cups with our pinkies up while nibbling on cucumber sandwiches until the day we die. 
+(click-replace: "C) My friends and I will never outgrow tea parties!! We will sip tea in tiny cups with our pinkies up while nibbling on cucumber sandwiches until the day we die. ")[That's not something someone with a Clean Girl aesthetic would do.]}
+
+{D) Going for a long hike in the woods! It’s always nice to reconnect with my closest friends while also reconnecting with nature.
+(click-replace: "D) Going for a long hike in the woods! It’s always nice to reconnect with my closest friends while also reconnecting with nature.")[That's not something someone with a Clean Girl aesthetic would do.]}
+
+
+
+:: pcg3 [trait] {"position":"1525,1450","size":"100,100"}
+[//We know who you are. Time for you to get the memo.//]
+
+(text-size: 1.1)[How do you wind down?]
+
+{(link: "A) Washing my sheets and cleaning my kitchen. There’s nothing like the scent of lysol and laundry detergent to make me feel at peace.")[(set: $clean to 2)(go-to: "personalityResults")
+]}
+
+{B) Depends on the day. Some days, it’s reading a historical analysis of Dante’s Inferno. Other days it’s getting drunk on red wine and watching chess tournaments.
+(click-replace: "B) Depends on the day. Some days, it’s reading a historical analysis of Dante’s Inferno. Other days it’s getting drunk on red wine and watching chess tournaments.")[That's not something someone with a Clean Girl aesthetic would do.]}
+
+{C) An at home spa day! Face masks, bubble bath, DIY pedicures, the whole party!
+(click-replace: "C) An at home spa day! Face masks, bubble bath, DIY pedicures, the whole party!")[That's not something someone with a Clean Girl aesthetic would do.]}
+
+{D) Sometimes the only way I can let go is by climbing up a tree. You can see the world so much clearer from up there.
+(click-replace: "D) Sometimes the only way I can let go is by climbing up a tree. You can see the world so much clearer from up there.")[That's not something someone with a Clean Girl aesthetic would do.]}
+
+
+
+:: pcq2 [trait] {"position":"1800,1375","size":"100,100"}
+[//We know who you are. Time for you to get the memo.//]
+
+(text-size: 1.1)[What’s your favorite way to spend time with friends??]
+
+{A) Working on our projects together in a coffee shop. True friends help each other hit their goals.
+(click-replace: "A) Working on our projects together in a coffee shop. True friends help each other hit their goals.")[That's not something someone with a Coquette aesthetic would do.]}
+
+{B) Debating the significance of the color red in Dracula. One day I’ll convince them I’m right.
+(click-replace: "B) Debating the significance of the color red in Dracula. One day I’ll convince them I’m right.")[That's not something someone with a Coquette aesthetic would do.]}
+
+{(link: "C) My friends and I will never outgrow tea parties!! We will sip tea in tiny cups with our pinkies up while nibbling on cucumber sandwiches until the day we die. ")[
+ (go-to: "pcq3")
+]}
+
+{D) Going for a long hike in the woods! It’s always nice to reconnect with my closest friends while also reconnecting with nature.
+(click-replace: "D) Going for a long hike in the woods! It’s always nice to reconnect with my closest friends while also reconnecting with nature.")[That's not something someone with a Coquette aesthetic would do.]}
+
+
+
+:: pcq3 [trait] {"position":"1800,1425","size":"100,100"}
+[//We know who you are. Time for you to get the memo.//]
+
+(text-size: 1.1)[How do you wind down??]
+
+{A) Washing my sheets and cleaning my kitchen. There’s nothing like the scent of lysol and laundry detergent to make me feel at peace.
+(click-replace: "A) Washing my sheets and cleaning my kitchen. There’s nothing like the scent of lysol and laundry detergent to make me feel at peace.")[That's not something someone with a Coquette aesthetic would do.]}
+
+{B) Depends on the day. Some days, it’s reading a historical analysis of Dante’s Inferno. Other days it’s getting drunk on red wine and watching chess tournaments.
+(click-replace: "B) Depends on the day. Some days, it’s reading a historical analysis of Dante’s Inferno. Other days it’s getting drunk on red wine and watching chess tournaments.")[That's not something someone with a Coquette aesthetic would do.]}
+
+{(link: "C) An at home spa day! Face masks, bubble bath, DIY pedicures, the whole party!")[
+ (set: $coquette to 2)(go-to: "personalityResults")
+]}
+
+{D) Sometimes the only way I can let go is by climbing up a tree. You can see the world so much clearer from up there.
+(click-replace: "D) Sometimes the only way I can let go is by climbing up a tree. You can see the world so much clearer from up there.")[That's not something someone with a Coquette aesthetic would do.]}
+
+
+
+:: pda2 [trait] {"position":"1675,1375","size":"100,100"}
+[//We know who you are. Time for you to get the memo.//]
+
+(text-size: 1.1)[What’s your favorite way to spend time with friends?]
+
+{A) Working on our projects together in a coffee shop. True friends help each other hit their goals.
+(click-replace: "A) Working on our projects together in a coffee shop. True friends help each other hit their goals.")[That's not something someone with a Dark Academia aesthetic would do.]}
+
+{(link: "B) Debating the significance of the color red in Dracula. One day I’ll convince them I’m right.")[(go-to: "pda3")
+]}
+
+{C) My friends and I will never outgrow tea parties!! We will sip tea in tiny cups with our pinkies up while nibbling on cucumber sandwiches until the day we die. 
+(click-replace: "C) My friends and I will never outgrow tea parties!! We will sip tea in tiny cups with our pinkies up while nibbling on cucumber sandwiches until the day we die. ")[That's not something someone with a Dark Academia aesthetic would do.]}
+
+{D) Going for a long hike in the woods! It’s always nice to reconnect with my closest friends while also reconnecting with nature.
+(click-replace: "D) Going for a long hike in the woods! It’s always nice to reconnect with my closest friends while also reconnecting with nature.")[That's not something someone with a Dark Academia aesthetic would do.]}
+
+
+
+:: pda3 [trait] {"position":"1675,1425","size":"100,100"}
+[//We know who you are. Time for you to get the memo.//]
+
+(text-size: 1.1)[How do you wind down?]
+
+{A) Washing my sheets and cleaning my kitchen. There’s nothing like the scent of lysol and laundry detergent to make me feel at peace.
+(click-replace: "A) Washing my sheets and cleaning my kitchen. There’s nothing like the scent of lysol and laundry detergent to make me feel at peace.")[That's not something someone with a Dark Academia aesthetic would do.]}
+
+{(link: "B) Depends on the day. Some days, it’s reading a historical analysis of Dante’s Inferno. Other days it’s getting drunk on red wine and watching chess tournaments.")[(set: $dark to 2)(go-to: "personalityResults")
+]}
+
+{C) An at home spa day! Face masks, bubble bath, DIY pedicures, the whole party!
+(click-replace: "C) An at home spa day! Face masks, bubble bath, DIY pedicures, the whole party!")[That's not something someone with a Dark Academia aesthetic would do.]}
+
+{D) Sometimes the only way I can let go is by climbing up a tree. You can see the world so much clearer from up there.
+(click-replace: "D) Sometimes the only way I can let go is by climbing up a tree. You can see the world so much clearer from up there.")[That's not something someone with a Dark Academia aesthetic would do.]}
+
+
+
+:: personalityClean [trait] {"position":"1525,1350","size":"100,100"}
+[//We know who you are. Time for you to get the memo.//]
+
+(text-size: 1.1)[What’s your go-to greeting?]
+
+{(link: "A) A confident smile and nod if I like their vibe, or my major RBF if I don’t.")[
+ (go-to: "pcg2")
+]}
+{B) I emerge from the shadows and murmur, “Ill met by moonlight.”
+(click-replace: "B) I emerge from the shadows and murmur, “Ill met by moonlight.”")[That's not something someone with a Clean Girl aesthetic would do.]}
+
+{C) A curtsy, and maybe a twirl if I’m feeling extra friendly!
+(click-replace: "C) A curtsy, and maybe a twirl if I’m feeling extra friendly!")[That's not something someone with a Clean Girl aesthetic would do.]}
+
+{D) I ask to pet their dog and then bond with their dog on an existential level.
+(click-replace: "D) I ask to pet their dog and then bond with their dog on an existential level.")[That's not something someone with a Clean Girl aesthetic would do.]}
+
+
+
+:: personalityCoquette [trait] {"position":"1800,1325","size":"100,100"}
+[//We know who you are. Time for you to get the memo.//]
+
+(text-size: 1.1)[What’s your go-to greeting?]
+
+{A) A confident smile and nod if I like their vibe, or my major RBF if I don’t.
+(click-replace: "A) A confident smile and nod if I like their vibe, or my major RBF if I don’t.")[That's not something someone with a Coquette aesthetic would do.]}
+
+{B) I emerge from the shadows and murmur, “Ill met by moonlight.”
+(click-replace: "B) I emerge from the shadows and murmur, “Ill met by moonlight.”")[That's not something someone with a Coquette aesthetic would do.]}
+
+{(link: "C) A curtsy, and maybe a twirl if I’m feeling extra friendly!")[
+ (go-to: "pcq2")
+]}
+
+{D) I ask to pet their dog and then bond with their dog on an existential level.
+(click-replace: "D) I ask to pet their dog and then bond with their dog on an existential level.")[That's not something someone with a Coquette aesthetic would do.]}
+
+
+
+:: personalityDark [trait] {"position":"1675,1325","size":"100,100"}
+[//We know who you are. Time for you to get the memo.//]
+
+(text-size: 1.1)[What’s your go-to greeting?]
+
+{A) A confident smile and nod if I like their vibe, or my major RBF if I don’t.
+(click-replace: "A) A confident smile and nod if I like their vibe, or my major RBF if I don’t.")[That's not something someone with a Dark Academia aesthetic would do.]}
+
+{(link: "B) I emerge from the shadows and murmur, “Ill met by moonlight.”")[
+ (go-to: "pda2")
+]}
+
+{C) A curtsy, and maybe a twirl if I’m feeling extra friendly!
+(click-replace: "C) A curtsy, and maybe a twirl if I’m feeling extra friendly!")[That's not something someone with a Dark Academia aesthetic would do.]}
+
+{D) I ask to pet their dog and then bond with their dog on an existential level.
+(click-replace: "D) I ask to pet their dog and then bond with their dog on an existential level.")[That's not something someone with a Dark Academia aesthetic would do.]}
+
+
+
+:: personalityGoblin [trait] {"position":"1925,1350","size":"100,100"}
+[//We know who you are. Time for you to get the memo.//]
+
+(text-size: 1.1)[What’s your go-to greeting?]
+
+{A) A confident smile and nod if I like their vibe, or my major RBF if I don’t.
+(click-replace: "A) A confident smile and nod if I like their vibe, or my major RBF if I don’t.")[That's not something someone with a Goblicore aesthetic would do.]}
+
+{B) I emerge from the shadows and murmur, “Ill met by moonlight.”
+(click-replace: "B) I emerge from the shadows and murmur, “Ill met by moonlight.”")[That's not something someone with a Goblicore aesthetic would do.]}
+
+{C) A curtsy, and maybe a twirl if I’m feeling extra friendly
+(click-replace: "C) A curtsy, and maybe a twirl if I’m feeling extra friendly")[That's not something someone with a Goblicore aesthetic would do.]}
+
+{(link: "D) I ask to pet their dog and then bond with their dog on an existential level.")[
+ (go-to: "pgob2")
+]}
+
+
+
+
+
+:: personalityResults [trait] {"position":"1725,1550","size":"100,100"}
+{(text-size: 1.3)[Everyone knows you as: (if: $clean is 2)[Assertive]
+(else-if: $dark is 2)[Intellectual]
+(else-if: $coquette is 2)[Graceful]
+(else-if: $goblin is 2)[Contemplative]]}
+
+
+
+
+
+(link: "RECOMMENDED QUIZ: What mental health struggle are you facing?")[
+  (if: $clean is 2)[(go-to: "cleanMental")]
+  (else-if: $dark is 2)[(go-to: "darkMental")]
+   (else-if: $coquette is 2)[(go-to: "coquetteMental")]
+     (else-if: $goblin is 2)[(go-to: "goblinMental")]
+]
+
+(link: "Return to Home Page")[
+  (go-to: "start")
+]
+
+
+
+:: pgob2 [trait] {"position":"1925,1400","size":"100,100"}
+[//We know who you are. Time for you to get the memo.//]
+
+(text-size: 1.1)[What’s your favorite way to spend time with friends??]
+
+{A) Working on our projects together in a coffee shop. True friends help each other hit their goals.
+(click-replace: "A) Working on our projects together in a coffee shop. True friends help each other hit their goals..")[That's not something someone with a Goblincore aesthetic would do.]}
+
+{B) Debating the significance of the color red in Dracula. One day I’ll convince them I’m right.
+(click-replace: "B) Debating the significance of the color red in Dracula. One day I’ll convince them I’m right.")[That's not something someone with a Goblincore aesthetic would do.]}
+
+{C) My friends and I will never outgrow tea parties!! We will sip tea in tiny cups with our pinkies up while nibbling on cucumber sandwiches until the day we die.
+(click-replace: "D) C) My friends and I will never outgrow tea parties!! We will sip tea in tiny cups with our pinkies up while nibbling on cucumber sandwiches until the day we die.")[That's not something someone with a Goblincore aesthetic would do.]}
+
+{(link: "D) Going for a long hike in the woods! It’s always nice to reconnect with my closest friends while also reconnecting with nature.")[
+ (go-to: "pgob3")
+]}
+
+
+
+:: pgob3 [trait] {"position":"1925,1450","size":"100,100"}
+[//We know who you are. Time for you to get the memo.//]
+
+(text-size: 1.1)[How do you wind down??]
+
+{A) Washing my sheets and cleaning my kitchen. There’s nothing like the scent of lysol and laundry detergent to make me feel at peace.
+(click-replace: "A) Washing my sheets and cleaning my kitchen. There’s nothing like the scent of lysol and laundry detergent to make me feel at peace.")[That's not something someone with a Coquette aesthetic would do.]}
+
+{B) Depends on the day. Some days, it’s reading a historical analysis of Dante’s Inferno. Other days it’s getting drunk on red wine and watching chess tournaments.
+(click-replace: "B) Depends on the day. Some days, it’s reading a historical analysis of Dante’s Inferno. Other days it’s getting drunk on red wine and watching chess tournaments.")[That's not something someone with a Coquette aesthetic would do.]}
+
+ {C) An at home spa day! Face masks, bubble bath, DIY pedicures, the whole party!
+(click-replace: "C) An at home spa day! Face masks, bubble bath, DIY pedicures, the whole party!")[That's not something someone with a Coquette aesthetic would do.]}
+
+{(link: "D) Sometimes the only way I can let go is by climbing up a tree. You can see the world so much clearer from up there.")[
+ (set: $goblin to 2)(go-to: "personalityResults")
+]}
+
+
+
+:: psychResults [psych] {"position":"1750,1825","size":"100,100"}
+{(set: $ending to it +1)
+(text-size: 1.3)[People with your aesthetic generally struggle with (if: $clean is 3)[OCD]
+(else-if: $dark is 3)[Narcissistic Personality Disorder]
+(else-if: $coquette is 3)[Disordered Eating]
+(else-if: $goblin is 3)[Social Anxiety]]}
+
+
+
+
+
+
+{(link: "Return to Home Page")[
+  (go-to: "start")
+]}
+
+
+
+:: romFan [show] {"position":"175,200","size":"100,100"}
+{
+(set: $showA to 0)
+(set: $showB to 0)
+(set: $showC to 0)
+(set: $showD to 0)
+[//Favorite show loading...//]}
+
+
+(text-size: 1.1)[Surprise! To show our appreciation, we're including a free magazine subscription with your new show recommendation!]
+
+[Which magazine are you subscribing to??]
+
+
+(link: "A)")[
+  (set: $showB to it +5)
+  (go-to: "showResults")
+] <img src="images/knot.jpg" alt="knot">
+
+(link: "B)")[
+  (set: $showD to it +5)
+  (go-to: "showResults")
+] <img src="images/fairytale.png" alt="fairytale">
+
+
+
+
+:: romSci [show] {"position":"150,175","size":"100,100"}
+{
+(set: $showA to 0)
+(set: $showB to 0)
+(set: $showC to 0)
+(set: $showD to 0)
+[//Favorite show loading...//]}
+
+
+(text-size: 1.1)[Surprise! To show our appreciation, we're including a free magazine subscription with your new show recommendation!]
+
+[Which magazine are you subscribing to??]
+
+
+(link: "A)")[
+  (set: $showB to it +5)
+  (go-to: "showResults")
+] <img src="images/knot.jpg" alt="knot">
+
+(link: "B)")[
+  (set: $showC to it +5)
+  (go-to: "showResults")
+] <img src="images/wired.jpg" alt="wired">
+
+
+
+
+:: sciFan [show] {"position":"200,225","size":"100,100"}
+{
+(set: $showA to 0)
+(set: $showB to 0)
+(set: $showC to 0)
+(set: $showD to 0)
+[//Favorite show loading...//]}
+
+
+(text-size: 1.1)[Surprise! To show our appreciation, we're including a free magazine subscription with your new show recommendation!]
+
+[Which magazine are you subscribing to??]
+
+
+(link: "A)")[
+  (set: $showC to it +5)
+  (go-to: "showResults")
+] <img src="images/wired.jpg" alt="wired">
+
+(link: "B)")[
+  (set: $showD to it +5)
+  (go-to: "showResults")
+] <img src="images/fairytale.png" alt="fairytale">
+
+
+
+
+:: show2 [show] {"position":"0,75","size":"100,100"}
+[//Favorite show loading...//]
+
+
+(text-size: 1.1)[Which movie character feels like a kindred spirit?]
+
+
+(link: "A)") [
+  (set: $showA to it+ 1)
+  (go-to: "show3")
+]  <img src="images/elf.jpg" alt="elf">
+
+(link: "B)") [
+  (set: $showB to it + 1)
+  (go-to: "show3")
+]  <img src="images/loveactually.png" alt="love actually">
+
+(link: "C)")[
+  (set: $showC to it + 1)
+  (go-to: "show3")
+]  <img src="images/sev.jpg" alt="severance">
+
+(link: "D)")[
+  (set: $showD to it + 1)
+  (go-to: "show3")
+] <img src="images/peter.jpg" alt="peter pan">
+
+
+:: show3 [show] {"position":"0,100","size":"100,100"}
+[//Favorite show loading...//]
+
+
+(text-size: 1.1)[Which object do you resonate with?]
+
+
+(link: "A)") [
+  (set: $showA to it + 1)
+  (go-to: "show4")
+]  <img src="images/chicken.png" alt="chicken">
+
+(link: "B)") [
+  (set: $showB to it + 1)
+  (go-to: "show4")
+]  <img src="images/rose.png" alt="rose">
+
+(link: "C)")[
+  (set: $showC to it + 1)
+  (go-to: "show4")
+]  <img src="images/hover.png" alt="hover">
+
+(link: "D)")[
+  (set: $showD to it + 1)
+  (go-to: "show4")
+] <img src="images/pencil.png" alt="pencils">
+
+
+:: show4 [show] {"position":"0,125","size":"100,100"}
+[//Favorite show loading...//]
+
+
+(text-size: 1.1)[Which painting catches your eye?]
+
+
+(link: "A)") [
+  (set: $showA to it+ 1)
+  (go-to: "show5")
+]  <img src="images/dance.jpg" alt="dance">
+
+(link: "B)") [
+  (set: $showB to it + 1)
+  (go-to: "show5")
+]  <img src="images/swing.jpg" alt="swing">
+
+(link: "C)")[
+  (set: $showC to it + 1)
+  (go-to: "show5")
+]  <img src="images/guernica.jpg" alt="guernica">
+
+(link: "D)")[
+  (set: $showD to it + 1)
+  (go-to: "show5")
+] <img src="images/starrynight.jpg" alt="starrynight">
+
+
+:: show5 [show] {"position":"0,150","size":"100,100"}
+[//Favorite show loading...//]
+
+
+(text-size: 1.1)[Which album are you playing on repeat?]
+
+
+(link: "A)") [
+  (set: $showA to it +1)
+  (go-to: "showResults")
+]  <img src="images/weird.jpg" alt="weird">
+
+(link: "B)") [
+  (set: $showB to it +1)
+  (go-to: "showResults")
+]  <img src="images/lover.jpg" alt="lover">
+
+(link: "C)")[
+  (set: $showC to it +1)
+  (go-to: "showResults")
+]  <img src="images/radiohead.png" alt="radiohead">
+
+(link: "D)")[
+  (set: $showD to it +1)
+  (go-to: "showResults")
+] <img src="images/howl.jpg" alt="howl">
+
+
+:: showResults [show] {"position":"0,175","size":"100,100"}
+//Your favorite show is undoubtedly...//
+
+{
+(text-size: 1.3)[(if: $showA is $showB and $showA is 2)[
+  (go-to: "comRom")
+]
+(else-if: $showA is $showC and $showA is 2)[
+  (go-to: "comSci")
+]
+(else-if: $showA is $showD and $showA is 2)[
+  (go-to: "comFan")
+]
+(else-if: $showB is $showC and $showB is 2)[
+  (go-to: "romSci")
+]
+(else-if: $showB is $showD and $showB is 2)[
+  (go-to: "romFan")
+]
+(else-if: $showC is $showD and $showC is 2)[
+  (go-to: "sciFan")
+]
+(else-if: $showA > $showB and $showA > $showC and $showA > $showD)[(set: $comedy to 1)Modern Family]
+
+(else-if: $showB> $showA and $showB > $showC and $showB > $showD)[(set: $romance to 1) The Bachelorette]
+
+(else-if: $showC > $showA and $showC > $showB and $showC > $showD) [(set: $tech to 1) Silo]
+
+(else-if: $showD > $showA and $showD > $showB and $showD > $showC) [(set: $art to 1)Avatar: the Last Airbender]
+]}
+
+
+
+
+
+{(link: "RECOMMENDED QUIZ: Play would rather, and we’ll guess the hobby you’ve secretly been dying to try!")[
+  (go-to: "hobby")
+]}
+
+{(link: "Return to Home Page")[
+  (go-to: "start")
+]}
+
+(if: $book is 0)[(live: 3s)[(t8n:"dissolve")[(link: "Read a new book?")[
+  (go-to: "Library")
+]](stop:)]]
+
+
+:: standGamePaint [hobby] {"position":"225,450","size":"100,100"}
+{(set: $hobbyA to 0)
+(set: $hobbyB to 0)
+(set: $hobbyC to 0)
+(set: $hobbyD to 0)}
+[//New hobby loading...//]}
+
+
+(text-size: 1.1)[Last but not least, would you rather:]
+
+
+(link: "A) Have everyone constantly laughing at everything you say")[
+  (set: $hobbyA to it +5)
+  (go-to: "hobbyResults")
+]
+
+(link: "B) Have everyone you know become cyborgs")[
+  (set: $hobbyC to it +5)
+  (go-to: "hobbyResults")
+]
+
+(link: "C) Have everything you draw come to life")[
+  (set: $hobbyD to it +5)
+  (go-to: "hobbyResults")
+]
+  
+
+
+
+:: standWriteGame [hobby] {"position":"175,400","size":"100,100"}
+{(set: $hobbyA to 0)
+(set: $hobbyB to 0)
+(set: $hobbyC to 0)
+(set: $hobbyD to 0)
+[//New hobby loading...//]}
+
+
+(text-size: 1.1)[Last but not least, would you rather:]
+
+
+(link: "A) Have everyone constantly laughing at everything you say")[
+  (set: $hobbyA to it +5)
+  (go-to: "hobbyResults")
+]
+
+(link: "B) Have everyone constantly falling madly in love with you")[
+  (set: $hobbyB to it +5)
+  (go-to: "hobbyResults")
+]
+
+(link: "C) Have everyone you know become cyborgs")[
+  (set: $hobbyC to it +5)
+  (go-to: "hobbyResults")
+]
+
+  
+
+
+
+:: standWritePaint [hobby] {"position":"200,425","size":"100,100"}
+{(set: $hobbyA to 0)
+(set: $hobbyB to 0)
+(set: $hobbyC to 0)
+(set: $hobbyD to 0)
+[//New hobby loading...//]}
+
+
+(text-size: 1.1)[Last but not least, would you rather:]
+
+
+(link: "A) Have everyone constantly laughing at everything you say")[
+  (set: $hobbyA to it +5)
+  (go-to: "hobbyResults")
+]
+
+(link: "B) Have everything you draw come to life")[
+  (set: $hobbyB to it +5)
+  (go-to: "hobbyResults")
+]
+
+(link: "C) Have everything you draw come to life")[
+  (set: $hobbyD to it +5)
+  (go-to: "hobbyResults")
+]
+  
+
+
+
+:: start {"position":"1750,775","size":"100,100"}
+{(set: $walk to 0)
+(set: $friend to 0)
+(set: $book to 0)
+
+(text-size: 1.2)[WELCOME WELCOME WELCOME to PersonHood!!]}
+
+[Just think of this site as the neighborhood of your SOUL!!]
+
+[Are you ready to find out who you REALLY are?? <3 <3 <3]
+
+
+
+[[QUIZ: Plan a dinner party and we'll tell you your celebrity soul mate!]]
+
+[[QUIZ: Everyone has a unique aesthetic! What's yours?]]
+
+[[QUIZ: We can guess your favorite show in just FIVE questions!]]
+
+
+{
+(if: $ending < 3)[[[Exit]]]
+
+(else-if: $ending >= 3 )[(text-size: 1.2)[[[Now what?|Ending]]]
+
+]}
+  
+
+
+
+:: taylorBeyonce [dinner] {"position":"3125,200","size":"100,100"}
+{(set: $dinnerA to 0)
+(set: $dinnerB to 0)
+(set: $dinnerC to 0)
+(set: $dinnerD to 0)
+[//Choose wisely! This could determine your future spouse!//]}
+
+
+(text-size: 1.1)[Now, for one final question to determine your fate...]
+
+
+(link: "A) There’s no better way to end a meal than by drinking hot cocoa and all falling asleep on the couch while watching a movie!")[
+  (set: $dinnerA to it +5)
+  (go-to: "dinnerResults")
+]
+
+(link: "B) It’s best to have something light to ease the stomach, such as a gourmet gold-infused rose petal digestif!")[
+  (set: $dinnerD to it +5)
+  (go-to: "dinnerResults")
+]
+
+
+
+
+  
+
+
+
+:: taylorBowie [dinner] {"position":"3050,150","size":"100,100"}
+{(set: $dinnerA to 0)
+(set: $dinnerB to 0)
+(set: $dinnerC to 0)
+(set: $dinnerD to 0)
+[//Choose wisely! This could determine your future spouse!//]}
+
+
+(text-size: 1.1)[Now, for one final question to determine your fate...]
+
+
+(link: "A) There’s no better way to end a meal than by drinking hot cocoa and falling asleep on the couch while watching a movie!")[
+  (set: $dinnerA to it +5)
+  (go-to: "dinnerResults")
+]
+
+(link: "A) A vodka-fueled dance battle is the best way to aid digestion, and I’d die on that hill. ")[
+  (set: $dinnerB to it +5)
+  (go-to: "dinnerResults")
+]
+
+
+  
+
+
+
+:: taylorDwayne [dinner] {"position":"3100,175","size":"100,100"}
+{(set: $dinnerA to 0)
+(set: $dinnerB to 0)
+(set: $dinnerC to 0)
+(set: $dinnerD to 0)
+[//Choose wisely! This could determine your future spouse!//]}
+
+
+(text-size: 1.1)[Now, for one final question to determine your fate...]
+
+
+(link: "A) There’s no better way to end a meal than by drinking hot cocoa and all falling asleep on the couch while watching a movie!")[
+  (set: $dinnerA to it +5)
+  (go-to: "dinnerResults")
+]
+
+(link: "B) I always like to go for a walk after a hearty meal–why eat so well if not to enjoy some movement and feel strong afterward? ")[
+  (set: $dinnerC to it +5)
+  (go-to: "dinnerResults")
+]
+
+
+
+
+  
+
+
+
+:: writeGamePaint [hobby] {"position":"250,475","size":"100,100"}
+{(set: $hobbyA to 0)
+(set: $hobbyB to 0)
+(set: $hobbyC to 0)
+(set: $hobbyD to 0)
+[//New hobby loading...//]}
+
+
+(text-size: 1.1)[Last but not least, would you rather:]
+
+
+(link: "A) Have everyone you know become cyborgs")[
+  (set: $hobbyC to it +5)
+  (go-to: "hobbyResults")
+]
+
+(link: "B) Have everyone constantly falling madly in love with you")[
+  (set: $hobbyB to it +5)
+  (go-to: "hobbyResults")
+]
+
+(link: "C) Have everything you draw come to life")[
+  (set: $hobbyD to it +5)
+  (go-to: "hobbyResults")
+]
+  
+
+
+
+:: StoryStylesheet [stylesheet]
+tw-sidebar {
+  display: none;
+}
+
+img {
+width:150px;
+height:auto;
+}
+
+
+tw-passage {
+  border: 3px solid LightPink; /* Gray border around the box */
+  border-radius: 100px; /* Rounded corners on the box */
+  background: rgba(255, 255, 255); /* 30% transparent box */
+  padding: 100px;
+
+}
+
+tw-story {	
+  /* The following changes the text */
+  color: rgba(204, 51, 153); /* Set text to green or other color */
+  font-size: 20px;
+	
+  
+  /* Add a Mars background that will cover the screen */
+  background-image: url("images/bg6.jpg");
+}
+
+tw-link {
+  color: rgba(255, 102, 204); /* Set the link color to darkblue */
+  transition: color .5s ease-in-out;
+    text-shadow: 1px 1px rgba(255, 255, 255); /* Green text shadow */
+}
+
+tw-story[tags~="dinner"] {
+  background-image: url("images/pinkfloral.jpg");
+  background-position: center;
+ 
+}
+
+tw-story[tags~="language"] {
+  background-image: url("images/bg14.png");
+  background-position: center;
+ 
+}
+
+tw-story[tags~="failure"] {
+  background-image: url("images/bg12.png");
+  background-position: center;
+ 
+}
+
+tw-story[tags~="aesthetic"] {
+  background-image: url("images/floral.png");
+  background-position: center;
+ 
+}
+
+tw-story[tags~="trait"] {
+  background-image: url("images/flow.jpg");
+  background-position: center;
+ 
+}
+
+tw-story[tags~="psych"] {
+  background-image: url("images/smallflor.jpg");
+  background-position: center;
+ 
+}
+
+tw-story[tags~="show"] {
+  background-image: url("images/trippy.png");
+  background-position: center;
+ 
+}
+
+tw-story[tags~="hobby"] {
+  background-image: url("images/happy.png");
+  background-position: center;
+ 
+}
+
+tw-story[tags~="career"] {
+  background-image: url("images/flowersmall.jpg");
+  background-position: center;
+ 
+}
+
+tw-story[tags~="gettingBetter"] {
+  	background-image: url("images/butterfly.jpg");
+    background-position: center;
+}
+
+tw-enchantment[click-replace] {
+  color: #cc3399
+;
+}
